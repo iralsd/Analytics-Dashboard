@@ -1,0 +1,179 @@
+
+.header {
+    position: fixed;
+    top: 0;
+    width: calc(100% - 40px);
+    background: rgb(0, 0, 0);
+    justify-content: space-between;
+    z-index: 1000;  
+    display: flex; 
+    gap: 20px;
+    align-items: center;
+}
+.icon-h{
+    width: 24px;
+    height: 24px;
+
+}
+
+.header-text {
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600; 
+    font-size: 20px;
+    color: aliceblue;
+}
+
+body {
+    background-color: #000000;
+    color: white;
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    padding: 20px;
+}
+
+.title_body {
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600; 
+    font-size: 17px;
+    color: aliceblue;
+    margin-top: 50px;
+}
+
+
+.blok1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background-color: #1c1c1e;
+    padding: 20px;
+    border-radius: 8px;
+    height: 88px;
+}
+
+.name {
+    color: #8e8e93; 
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400; 
+    font-size: 15px;
+}
+
+.count { 
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600; 
+    font-size: 17px;
+}
+
+
+.blok2 {
+    background-color: #1c1c1e;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.perf-item {
+    margin-bottom: 20px; 
+}
+
+.perf-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: white;
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400; 
+    font-size: 15px;
+}
+
+.progress-bg {
+    background-color: #3a3a3c;
+    height: 8px;
+    border-radius: 4px;
+}
+
+.progress-fill {
+    background-color: #d4a017; 
+    height: 100%;
+    border-radius: 4px;
+}
+
+.procent{
+    color: #d4a017;
+}
+
+.blok3 {
+    background-color: #1c1c1e;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+
+.suggestion-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 15px 0;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.icon-g{
+    margin: 5px;
+    width: 20px;
+    height: 12px;
+
+}
+.sugg-title {
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600; 
+    font-size: 15px;
+    margin: 0 0 5px 0;
+}
+
+.sugg-desc {
+    color: #8e8e93;
+    font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400; 
+    font-size: 13px;
+    margin: 0;
+}
+
+.foot{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #1c1c1e;;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+.icon-f{
+    width: 24px;
+    height: 24px;
+    display: block;
+    position: relative;
+    z-index: 1010;
+
+}
+.p-foot{
+    font-size: 10px;
+}
+.p-foot-g{
+    font-size: 10px;
+    color: #d4a017;
+}
+.icon-name{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center; 
+    flex: 1;
+    
+}
